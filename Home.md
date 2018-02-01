@@ -2,8 +2,8 @@
 
 Algunas cosas interesantes:
 
---> Arquitectura
---> Periféricos
---> Recursos
---> Conjunto de instrucciones
---> Herramientas
+* --> Arquitectura
+* --> Periféricos
+* --> Recursos
+* --> Conjunto de instrucciones
+* --> Herramientas
